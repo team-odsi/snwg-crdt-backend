@@ -37,6 +37,7 @@ describe('initialize yjs report', () => {
         expect(updatedDoc.getArray('snwg_products').length).toBeGreaterThan(0);
         expect(updatedDoc.getArray('summary_proposed_activities').length).toBeGreaterThan(0);
         expect(updatedDoc.getArray('commercial_products').length).toBeGreaterThan(0);
+        expect(updatedDoc.getArray('training_resources_selected').length).toBeGreaterThan(0);
         expect(updatedDoc.getArray('missions_selected').length).toBeGreaterThan(0);
         expect(updatedDoc.getArray('upcoming_missions_selected').length).toBeGreaterThan(0);
     });
@@ -87,6 +88,7 @@ describe('mutate yjs report', () => {
         expect(updatedDoc.getArray('snwg_products').length).toBe(0);
         expect(updatedDoc.getArray('summary_proposed_activities').length).toBe(0);
         expect(updatedDoc.getArray('commercial_products').length).toBe(0);
+        expect(updatedDoc.getArray('training_resources_selected').length).toBe(0);
         expect(updatedDoc.getArray('missions_selected').length).toBe(0);
         expect(updatedDoc.getArray('upcoming_missions_selected').length).toBe(0);
     });
