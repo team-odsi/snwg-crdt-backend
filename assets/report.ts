@@ -865,6 +865,9 @@ const reportDocument: ReportDocument = {
         'C3322810210-LPCLOUD',
         'C2021957295-LPCLOUD',
     ],
+    training_resources_selected: [
+        'training_resources__ornl_daac',
+    ],
 };
 
 export const report: Report = {
