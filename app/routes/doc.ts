@@ -56,6 +56,7 @@ interface DocGetResponse {
     snwg_products?: number[] | null;
     summary_proposed_activities?: number[] | null;
     commercial_products?: number[] | null;
+    training_resources_selected?: string[] | null;
     missions_selected?: {
         mission_id?: string | null;
         instrument_id?: string[] | null;

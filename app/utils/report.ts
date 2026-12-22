@@ -24,6 +24,7 @@ export interface ReportDocument {
     snwg_products?: number[];
     summary_proposed_activities?: number[];
     commercial_products?: number[];
+    training_resources_selected?: string[];
 
     missions_selected?: Mission[];
     upcoming_missions_selected?: Mission[];
@@ -89,6 +90,10 @@ export const schema = {
         commercial_products: {
             type: Y.Array,
             member: 'number',
+        },
+        training_resources_selected: {
+            type: Y.Array,
+            member: 'string',
         },
 
         missions_selected: {
@@ -171,6 +176,7 @@ export function slateReportToDoc(report: Report, doc: Y.Doc) {
         snwg_products: document.snwg_products ?? [],
         summary_proposed_activities: document.summary_proposed_activities ?? [],
         commercial_products: document.commercial_products ?? [],
+        training_resources_selected: document.training_resources_selected ?? [],
 
         missions_selected: document.missions_selected?.map(mission => ({
             mission_id: mission.mission_id,
